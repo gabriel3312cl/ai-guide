@@ -1,0 +1,37 @@
+[project]
+name = "ai-guide-library-mcp"
+version = "0.1.0"
+description = "Local hybrid vector library and read-only MCP server for software and AI engineering references"
+readme = "README.md"
+license = "LicenseRef-MITNC-1.0"
+license-files = ["LICENSE"]
+authors = [{ name = "Gabriel Serra" }]
+requires-python = ">=3.12"
+dependencies = [
+  "lxml>=5,<7",
+  "mcp[cli]==2.2.0",
+  "numpy>=2,<3",
+  "pypdf>=6,<7",
+  "sentence-transformers>=5,<6",
+  "sqlite-vec==0.1.9",
+]
+
+[project.scripts]
+ai-guide-index = "ai_guide_mcp.cli:main"
+ai-guide-mcp = "ai_guide_mcp.server:main"
+
+[dependency-groups]
+dev = [
+  "pytest>=8,<9",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/ai_guide_mcp"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src", "."]
+testpaths = ["tests"]

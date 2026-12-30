@@ -1,0 +1,17 @@
+.DS_Store
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.codegraph/
+.env
+.env.*
+
+# Material privado: libros, texto extraído e índice. Solo se publica la guía propia.
+/books/
+/data/
+/knowledge/*
+!/knowledge/guia/
+
+# Contiene frases literales de los libros.
+/tests/fixtures/retrieval_cases_passages.json

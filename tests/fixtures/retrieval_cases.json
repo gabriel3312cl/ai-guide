@@ -1,0 +1,155 @@
+[
+  {
+    "query": "cómo evitar reservas duplicadas cuando el calendario responde tarde",
+    "mode": "hybrid",
+    "corpora": [
+      "guide",
+      "project"
+    ],
+    "expected_section_ids": [
+      "project-0003-agendamiento",
+      "guide-herramientas"
+    ]
+  },
+  {
+    "query": "context precision context recall evaluation RAG",
+    "mode": "hybrid",
+    "expected_section_ids": [
+      "ai-engineering-epub-0011",
+      "guide-contexto-y-memoria"
+    ]
+  },
+  {
+    "query": "prompt injection through MCP tool output authorization",
+    "mode": "hybrid",
+    "expected_section_ids": [
+      "generative-ai-design-patterns-epub-0011",
+      "ai-agents-in-action-second-edition-epub-0012"
+    ]
+  },
+  {
+    "query": "semantic indexing vector embeddings similarity search",
+    "mode": "hybrid",
+    "expected_section_ids": [
+      "generative-ai-design-patterns-epub-0007",
+      "generative-ai-design-patterns-epub-0012",
+      "generative-ai-design-patterns-epub-0008",
+      "designing-data-intensive-applications-2nd-edition-epub-0010",
+      "designing-data-intensive-applications-epub-0010"
+    ]
+  },
+  {
+    "query": "agent evaluation deterministic test cases handle structured outputs correctness expected schema called the right tool",
+    "mode": "hybrid",
+    "expected_section_ids": [
+      "ai-agents-in-action-second-edition-epub-0016"
+    ]
+  },
+  {
+    "query": "memoria de largo plazo para agentes y recuperación de contexto",
+    "mode": "hybrid",
+    "expected_section_ids": [
+      "guide-contexto-y-memoria",
+      "an-illustrated-guide-to-ai-agents-epub-0005"
+    ]
+  },
+  {
+    "query": "software architecture modularity coupling cohesion tradeoffs",
+    "mode": "hybrid",
+    "corpora": [
+      "source"
+    ],
+    "expected_section_ids": [
+      "fundamentals-of-software-architecture-epub-0009",
+      "software-architecture-the-hard-parts-epub-0008"
+    ]
+  },
+  {
+    "query": "bounded context aggregate ubiquitous language domain model",
+    "mode": "hybrid",
+    "corpora": [
+      "source"
+    ],
+    "expected_section_ids": [
+      "learning-domain-driven-design-epub-0011",
+      "learning-domain-driven-design-epub-0015",
+      "implementing-domain-driven-design-epub-0013"
+    ]
+  },
+  {
+    "query": "unit testing test doubles integration tests maintainability",
+    "mode": "hybrid",
+    "corpora": [
+      "source"
+    ],
+    "expected_section_ids": [
+      "unit-testing-principles-practices-and-patterns-epub-0022"
+    ]
+  },
+  {
+    "query": "Python GIL concurrency asyncio performance",
+    "mode": "hybrid",
+    "corpora": [
+      "source"
+    ],
+    "expected_section_ids": [
+      "fluent-python-2nd-edition-epub-0028",
+      "python-cookbook-3rd-edition-epub-0016"
+    ]
+  },
+  {
+    "query": "Django REST Framework serializers viewsets API",
+    "mode": "hybrid",
+    "corpora": [
+      "source"
+    ],
+    "expected_section_ids": [
+      "build-rest-apis-with-django-rest-framework-and-python-epub-0011",
+      "test-driven-development-with-python-epub-0045",
+      "web-development-with-django-cookbook-epub-0098"
+    ]
+  },
+  {
+    "query": "PostgreSQL execution plan query optimization index",
+    "mode": "hybrid",
+    "corpora": [
+      "source"
+    ],
+    "expected_section_ids": [
+      "postgresql-query-optimization-the-ultimate-guide-to-building-efficient-q-epub-0006"
+    ]
+  },
+  {
+    "query": "latency throughput profiling capacity planning",
+    "mode": "hybrid",
+    "corpora": [
+      "source"
+    ],
+    "expected_section_ids": [
+      "systems-performance-enterprise-and-the-cloud-epub-0020",
+      "bpf-performance-tools-epub-0018",
+      "the-art-of-capacity-planning-scaling-web-resources-in-the-cloud-epub-0115"
+    ]
+  },
+  {
+    "query": "React hooks component state props",
+    "mode": "hybrid",
+    "corpora": [
+      "source"
+    ],
+    "expected_section_ids": [
+      "react-cookbook-epub-0007",
+      "react-cookbook-epub-0009"
+    ]
+  },
+  {
+    "query": "Celery task retries idempotency worker queue",
+    "mode": "hybrid",
+    "corpora": [
+      "source"
+    ],
+    "expected_section_ids": [
+      "ultimate-web-api-development-with-django-rest-framework-build-robust-and-epub-0015"
+    ]
+  }
+]

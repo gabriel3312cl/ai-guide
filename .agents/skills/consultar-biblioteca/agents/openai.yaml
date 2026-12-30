@@ -1,0 +1,12 @@
+interface:
+  display_name: "Consultar biblioteca"
+  short_description: "Busca por MCP y cita la biblioteca privada"
+  default_prompt: "Usa $consultar-biblioteca para fundamentar esta tarea y registrar las secciones consultadas."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "ai_guide_library"
+      description: "Biblioteca local híbrida y de solo lectura"
+      transport: "stdio"
+policy:
+  allow_implicit_invocation: true
